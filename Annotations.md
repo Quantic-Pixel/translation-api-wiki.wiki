@@ -17,7 +17,7 @@ Definiert ein Übersetzungsfeld mit hierarchischem Schlüssel:
     key2 = "language_menu",
     key3 = "display",
     key4 = "title",
-    defaultMessage = "&b&lSelect Language"
+    defaultMessage = "<blue><large>Select Language"
 )
 private static ITranslation GUI_TITLE;
 ```
