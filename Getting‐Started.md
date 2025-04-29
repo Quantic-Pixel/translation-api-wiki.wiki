@@ -13,6 +13,7 @@ Füge dies zu deinem `pom.xml` hinzu:
     <artifactId>TranslationAPI</artifactId>
     <version>LATEST_VERSION</version> <!-- Aktuelle Version ermitteln -->
 </dependency>
+```
 
 ## 🚀 Basis-Initialisierung
 ```java
