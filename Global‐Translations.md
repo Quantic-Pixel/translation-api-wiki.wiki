@@ -13,6 +13,8 @@ global.modifyItemStack(itemStack);
 
 // Als Komponente erhalten
 Component component = global.toComponent();
+
+itemStack.editMeta(meta -> meta.displayName(component));
 ```
 
 ## 🛠️ Methodenübersicht
