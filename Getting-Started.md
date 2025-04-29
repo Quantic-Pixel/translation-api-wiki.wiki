@@ -1,7 +1,8 @@
 # ⚡ Erste Schritte
 
 ## 📦 Dependency einbinden
-[![Maven Version](https://img.shields.io/maven-metadata/v?metadataUrl=https://repo.repsy.io/mvn/9b6rhjvj/translationapi/net/quantic/TranslationAPI/maven-metadata.xml)](https://repsy.io/9b6rhjvj/maven/translationapi)
+###Current version is [![Maven Version](https://img.shields.io/maven-metadata/v?metadataUrl=https://repo.repsy.io/mvn/9b6rhjvj/translationapi/net/quantic/TranslationAPI/maven-metadata.xml)](https://repsy.io/9b6rhjvj/maven/translationapi)
+
 Füge dies zu deinem `pom.xml` hinzu:
 ```xml
 <repository>
