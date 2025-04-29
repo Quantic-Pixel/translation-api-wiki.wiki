@@ -21,6 +21,3 @@ TranslationAPIProvider.getAPI().initialize(
     "net.meinplugin.translations"  // Package mit Sprachklassen
 );
 ```
-```
-
----
