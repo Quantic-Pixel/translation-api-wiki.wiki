@@ -3,14 +3,14 @@
 Eine intuitive Lokalisierungs-API für Minecraft Plugins, die automatische Scans von Sprachklassen und dynamische Übersetzungen ermöglicht.
 
 ## 📌 Schnellstart
-- [⚡ Erste Schritte](Getting-Started.md)
-- [🔑 API-Initialisierung](API-Initialization.md)
-- [🗃️ Übersetzungsbeispiele](Examples.md)
+- [⚡ Erste Schritte](Getting-Started)
+- [🔑 API-Initialisierung](API-Initialization)
+- [🗃️ Übersetzungsbeispiele](Examples)
 
 ## 📚 Dokumentation
-- [🧩 Annotationen](Annotations.md)
-- [🌐 Übersetzungsschlüssel-Struktur](Key-Structure.md)
-- [🔄 Globale Übersetzungen](Global-Translations.md)
+- [🧩 Annotationen](Annotations)
+- [🌐 Übersetzungsschlüssel-Struktur](Key-Structure)
+- [🔄 Globale Übersetzungen](Global-Translations)
 
 ## 🔗 Nützliche Links
 - [Maven Repository](https://repo.repsy.io/mvn/9b6rhjvj/translationapi)
