@@ -21,6 +21,7 @@ itemStack.editMeta(meta -> meta.displayName(component));
 | Methode                 | Verwendung                          |
 |-------------------------|------------------------------------|
 | `replace()`             | Ersetzt Platzhalter               |
-| `modifyEntity()`        | Passt Entity-Namen an             |
+| `modifyEntity()`        | Passt Platzhalter im Entity an   |
+| `modifyItem()`          | Passt Platzhalter im Itemstack an |
 | `toComponent()`         | Gibt Adventure-Component zurück   |
 ```
