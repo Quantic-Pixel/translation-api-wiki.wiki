@@ -1,17 +1,17 @@
-# Quantic Translation API 
+# 🌍 Quantic Translation API 
 
-Eine Lokalisierungs-API für Minecraft Plugins mit automatischem Klassen-Scan.
+Eine intuitive Lokalisierungs-API für Minecraft Plugins, die automatische Scans von Sprachklassen und dynamische Übersetzungen ermöglicht.
 
-## Schnellstart
-- [Erste Schritte](Getting-Started.md)  
-- [API-Initialisierung](API-Initialization.md)  
-- [Beispiele](Examples.md)  
+## 📌 Schnellstart
+- [⚡ Erste Schritte](Getting-Started.md)  
+- [🔑 API-Initialisierung](API-Initialization.md)  
+- [🗃️ Übersetzungsbeispiele](Examples.md)  
 
-## Dokumentation
-- [Annotationen](Annotations.md)  
-- [Schlüsselstruktur](Key-Structure.md)  
-- [Globale Übersetzungen](Global-Translations.md)  
+## 📚 Dokumentation
+- [🧩 Annotationen](Annotations.md)  
+- [🌐 Übersetzungsschlüssel-Struktur](Key-Structure.md)  
+- [🔄 Globale Übersetzungen](Global-Translations.md)  
 
-## Links
-- [Maven Repository](https://repo.repsy.io/mvn/9b6rhjvj/translationapi)
-- Aktuelle Version: `X.Y.Z` <!-- Platzhalter für CI/CD -->
+## 🔗 Nützliche Links
+- [Maven Repository](https://repo.repsy.io/mvn/9b6rhjvj/translationapi)  
+- Aktuelle Version: `X.Y.Z` <!-- Automatisch durch CI/CD aktualisieren -->
