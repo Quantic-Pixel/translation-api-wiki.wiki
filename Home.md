@@ -1,4 +1,3 @@
-```
 # Quantic Translation API 
 
 Eine Lokalisierungs-API für Minecraft Plugins mit automatischem Klassen-Scan.
@@ -16,4 +15,3 @@ Eine Lokalisierungs-API für Minecraft Plugins mit automatischem Klassen-Scan.
 ## Links
 - [Maven Repository](https://repo.repsy.io/mvn/9b6rhjvj/translationapi)
 - Aktuelle Version: `X.Y.Z` <!-- Platzhalter für CI/CD -->
-```
