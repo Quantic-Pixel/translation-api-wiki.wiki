@@ -6,7 +6,7 @@ ITranslation translation = ...;
 IGlobalReplaceableText global = translation.getGlobal();
 
 // Platzhalter ersetzen
-global.replace("%player%", player.getName());
+global.replace("player", player.getName());
 
 // ItemStack anpassen
 global.modifyItemStack(itemStack);
