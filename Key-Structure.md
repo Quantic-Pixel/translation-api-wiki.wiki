@@ -10,8 +10,8 @@ Die Annotation `@LanguageField` definiert eine **hierarchische Schlüsselstruktu
 | Parameter | Beispielwert          | Beschreibung                                                                 |
 |----------|-----------------------|-----------------------------------------------------------------------------|
 | `key1`   | `"inventory"`         | **Wo** wird der Text gerendert?<br>(z. B. `message`, `actionbar`, `bossbar`) |
-| `key2`   | `"language_menu"`     | **Auf welcher Entität**?<br>(z. B. `player`, `zombie`, `villager`)           |
-| `key3`   | `"display"`           | **Aktionstyp**<br>(z. B. `create`, `update`, `delete`, `open`)               |
+| `key2`   | `"player"`            | **Auf welcher Entität**?<br>(z. B. `player`, `zombie`, `villager`)           |
+| `key3`   | `"open"`              | **Aktionstyp**<br>(z. B. `create`, `update`, `delete`, `open`)               |
 | `key4`   | `"title"`             | **Eindeutiger Identifier** des Texts                                        |
 | `key5`   | `"select"`            | **Unterteilung** bei komplexen Strukturen (optional)                        |
 
@@ -95,8 +95,3 @@ inventory:
     defaultMessage = "&cPlayer %player% not found!" // 🔠 Englisch
 )
 ```
-
----
-
-Die Struktur ist **strikt** und folgt deiner Code-Definition 1:1.  
-Testbar mit: [LanguageField.java](path/to/LanguageField.java)
