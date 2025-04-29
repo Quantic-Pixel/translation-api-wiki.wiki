@@ -7,9 +7,7 @@ ITranslationAPI api = TranslationAPIProvider.getAPI();
 // Plugin-spezifische Einstellungen
 api.initialize(
     "myplugin",  // Muss eindeutig sein!
-    "com.myplugin.translations",
-    config.getBoolean("use-cache"),
-    config.getInt("cache-ttl")
+    "com.myplugin.translations"
 );
 ```
 
