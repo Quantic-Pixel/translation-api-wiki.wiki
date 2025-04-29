@@ -1,5 +1,5 @@
 - **Start**
-  - [Home](Home.md)
+  - [Home](Home)
   - [Getting Started](Getting-Started)
 
 - **Kernkonzepte**
