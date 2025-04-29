@@ -1,0 +1,24 @@
+# 🔄 Globale Übersetzungen
+
+Für nicht-spielergebundene Inhalte (Items/Entities):
+```java
+ITranslation translation = ...;
+IGlobalReplaceableText global = translation.getGlobal();
+
+// Platzhalter ersetzen
+global.replace("%player%", player.getName());
+
+// ItemStack anpassen
+global.modifyItemStack(itemStack);
+
+// Als Komponente erhalten
+Component component = global.toComponent();
+```
+
+## 🛠️ Methodenübersicht
+| Methode                 | Verwendung                          |
+|-------------------------|------------------------------------|
+| `replace()`             | Ersetzt Platzhalter               |
+| `modifyEntity()`        | Passt Entity-Namen an             |
+| `toComponent()`         | Gibt Adventure-Component zurück   |
+```
