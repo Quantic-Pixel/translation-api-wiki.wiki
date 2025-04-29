@@ -1,6 +1,7 @@
 # ⚡ Erste Schritte
 
 ## 📦 Dependency einbinden
+[![](https://img.shields.io/maven-metadata/v?metadataUrl=https://repo.repsy.io/mvn/9b6rhjvj/translationapi/net/quantic/translation/TranslationAPI/maven-metadata.xml)](https://repsy.io/9b6rhjvj/maven/translationapi)
 Füge dies zu deinem `pom.xml` hinzu:
 ```xml
 <repository>
