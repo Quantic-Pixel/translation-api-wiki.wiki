@@ -19,7 +19,7 @@ public class GeneralTranslations {
 // Für einen Spieler
 Component msg = GeneralTranslations.PLAYER_NOT_FOUND
     .getFor(player)
-    .replace("%player%", targetName)
+    .replace("player", targetName)
     .toComponent();
 
 player.sendMessage(msg);
