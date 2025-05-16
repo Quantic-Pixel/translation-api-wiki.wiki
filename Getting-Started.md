@@ -14,6 +14,7 @@ Füge dies zu deinem `pom.xml` hinzu:
     <groupId>net.quantic</groupId>
     <artifactId>TranslationAPI-Paper</artifactId>
     <version>LATEST_VERSION</version> <!-- Aktuelle Version ermitteln -->
+    <scope>provided</scope>
 </dependency>
 ```
 
