@@ -11,8 +11,8 @@ Füge dies zu deinem `pom.xml` hinzu:
 </repository>
 
 <dependency>
-    <groupId>net.quantic.translation</groupId>
-    <artifactId>TranslationAPI</artifactId>
+    <groupId>net.quantic</groupId>
+    <artifactId>TranslationAPI-Paper</artifactId>
     <version>LATEST_VERSION</version> <!-- Aktuelle Version ermitteln -->
 </dependency>
 ```
